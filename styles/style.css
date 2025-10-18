@@ -1,0 +1,103 @@
+body{
+    width: 1280;
+    margin-right: auto;
+    margin-left: auto;
+    background-color:aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+}
+
+h1{
+    font-size: 70px;
+    font-weight: bold;
+}
+
+h2{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+p{
+    font-size: 30px;
+    text-align: justify;
+}
+
+header{
+    text-align: center;
+    background-color:rgb(255, 69, 69);
+    padding-bottom: 5px;
+    border-radius: 20px;
+}
+
+nav{
+    background-color: rgb(177, 10, 10);
+    margin: 20px;
+    height: 70px;
+}
+
+a{
+    text-decoration: none;
+    display: inline-block;
+    width: 200;
+    font-size: 25px;
+    padding: 7px;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 11px
+}
+
+div{
+    background-color: #af4c4cef;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);    
+}
+
+.image{
+
+    text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.imageLogo{
+    text-align: center;
+}
+
+#mapa{
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+#dados{
+    text-align: center;
+}
+
+a:link, a:visited{
+    font-size: 30px;
+    color: #000000ef;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #000000ef;
+    background-color: #df2a2a;
+    border-radius: 20px;
+}
+
+img{
+    display: block;
+    width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 30px;
+}
+
+#copy{
+    text-align: center;
+    padding: 20px;
+}
